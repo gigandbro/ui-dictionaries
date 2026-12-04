@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "en",
- "count": 827,
+ "count": 828,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nThe account is confirmed on behalf of the saved session — no code is needed.",
   "\nВ коде {1} цифр.": "\nThe code has {1} digits.",
@@ -546,6 +546,7 @@
   "Проверяем QR-код…": "Checking the QR code…",
   "Проверяем состояние…": "Checking status…",
   "Проверяем…": "Checking…",
+  "Проголосовали: {1}": "Voted: {1}",
   "Проигрывать .tgs-стикеры (Lottie). Когда выключено, показывается ": "Play .tgs stickers (Lottie). When off, ",
   "Проигрывать анимации и видео-стикеры прямо в переписке, без ": "Play animations and video stickers right in the chat, without ",
   "Профиль": "Profile",
