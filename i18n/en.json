@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "en",
- "count": 918,
+ "count": 920,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nThe account is confirmed on behalf of the saved session — no code is needed.",
   "\nВ коде {1} цифр.": "\nThe code has {1} digits.",
@@ -920,6 +920,8 @@
   "это не OGG/Opus": "this is not OGG/Opus",
   "это сообщение нельзя редактировать": "this message can't be edited",
   "это устройство": "this device",
-  "января": "January"
+  "января": "January",
+  "Слишком много попыток. Подождите {1} мин": "Too many attempts. Wait {1} min",
+  "Слишком много попыток. Подождите {1} ч": "Too many attempts. Wait {1} h"
  }
 }
