@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "en",
- "count": 920,
+ "count": 928,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nThe account is confirmed on behalf of the saved session — no code is needed.",
   "\nВ коде {1} цифр.": "\nThe code has {1} digits.",
@@ -922,6 +922,14 @@
   "это устройство": "this device",
   "января": "January",
   "Слишком много попыток. Подождите {1} мин": "Too many attempts. Wait {1} min",
-  "Слишком много попыток. Подождите {1} ч": "Too many attempts. Wait {1} h"
+  "Слишком много попыток. Подождите {1} ч": "Too many attempts. Wait {1} h",
+  "Настройки повреждены": "Settings are damaged",
+  "Данные удалены": "Data deleted",
+  "Закройте и откройте приложение заново.": "Close and reopen the app.",
+  "Файл настроек удалён или изменён. Приложение не может убедиться, что настройки ваши, и не открывается.": "The settings file was deleted or changed. The app cannot verify that the settings are yours, so it will not open.",
+  "Аккаунты и переписка целы. Если есть копия settings.json — верните файл на место и запустите приложение снова.": "Accounts and messages are intact. If you have a copy of settings.json, put it back and start the app again.",
+  "Удалить данные и начать заново": "Delete data and start over",
+  "Удалить всё?": "Delete everything?",
+  "Аккаунты, переписка и настройки будут удалены безвозвратно. Вернуть их будет нельзя.": "Accounts, messages and settings will be deleted permanently. They cannot be restored."
  }
 }
