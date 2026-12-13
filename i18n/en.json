@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "en",
- "count": 929,
+ "count": 933,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nThe account is confirmed on behalf of the saved session — no code is needed.",
   "\nВ коде {1} цифр.": "\nThe code has {1} digits.",
@@ -931,6 +931,10 @@
   "Удалить всё?": "Delete everything?",
   "Аккаунты, переписка и настройки будут удалены безвозвратно. Вернуть их будет нельзя.": "Accounts, messages and settings will be deleted permanently. They cannot be restored.",
   "Аккаунты и переписка целы — они лежат отдельно от настроек.": "Accounts and messages are intact — they are stored apart from the settings.",
-  "Вернуть доступ может копия settings.json, снятая версией 1.12.41 или новее: только в ней есть отпечаток, по которому приложение узнаёт свои настройки. Копии от более старых версий не подойдут.": "Only a copy of settings.json made by version 1.12.41 or newer can restore access: that file carries the fingerprint by which the app recognises its own settings. Copies from older versions will not work."
+  "Вернуть доступ может копия settings.json, снятая версией 1.12.41 или новее: только в ней есть отпечаток, по которому приложение узнаёт свои настройки. Копии от более старых версий не подойдут.": "Only a copy of settings.json made by version 1.12.41 or newer can restore access: that file carries the fingerprint by which the app recognises its own settings. Copies from older versions will not work.",
+  "Реакция двойным нажатием": "Reaction on double tap",
+  "Двойное нажатие на сообщение ставит быструю реакцию, повторное — снимает её. ": "A double tap on a message adds your quick reaction, another double tap removes it. ",
+  "Когда выключено, двойное нажатие ничего не делает: меню остаётся на долгом нажатии.": "When off, a double tap does nothing: the menu stays on long press.",
+  "Быстрая реакция": "Quick reaction"
  }
 }
