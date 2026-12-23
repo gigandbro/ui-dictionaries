@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "en",
- "count": 1041,
+ "count": 1043,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nThe account is confirmed on behalf of the saved session — no code is needed.",
   "\nВ коде {1} цифр.": "\nThe code has {1} digits.",
@@ -170,6 +170,7 @@
   "Введите облачный пароль": "Enter the cloud password",
   "Введите облачный пароль — он нужен только для подтверждения входа и не сохраняется.": "Enter the cloud password — it is only needed to confirm the sign-in and is not saved.",
   "Введите пароль": "Enter the password",
+  "Ввести другой номер": "Enter a different number",
   "Ввести пароль": "Enter password",
   "Вернуть встроенные": "Restore built-in",
   "Вернуть доступ может копия settings.json, снятая версией 1.12.41 или новее: только в ней есть отпечаток, по которому приложение узнаёт свои настройки. Копии от более старых версий не подойдут.": "Only a copy of settings.json made by version 1.12.41 or newer can restore access: that file carries the fingerprint by which the app recognises its own settings. Copies from older versions will not work.",
@@ -416,6 +417,7 @@
   "Не удалось {1}: {2}": "Failed to {1}: {2}",
   "Не удалось {1}: достигнут лимит каналов и групп (500)": "Failed to {1}: the channel and group limit is reached (500)",
   "Не удалось {1}: доступ к чату закрыт": "Failed to {1}: access to the chat is closed",
+  "Не удалось вернуться к вводу номера: {1}": "Could not return to phone number entry: {1}",
   "Не удалось включить микрофон: {1}": "Failed to enable the microphone: {1}",
   "Не удалось войти в новую сессию: {1}": "Could not sign in to the new session: {1}",
   "Не удалось войти по токену (код {1})": "Could not sign in with the token (code {1})",
