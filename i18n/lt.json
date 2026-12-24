@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "lt",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nPaskyra patvirtinama išsaugotos sesijos vardu — kodas nereikalingas.",
   "\nВ коде {1} цифр.": "\nKode {1} skaitmenų.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "Išsaugotų GIF nėra — ieškokite per paiešką",
   "Список пуст — не удалось получить сессии.": "Sąrašas tuščias — nepavyko gauti sesijos.",
   "Список пуст.": "Sąrašas tuščias.",
+  "Спойлер": "SPOILERIS",
   "Ссылка Telegram не распознана": "Telegram nuoroda neatpažinta",
   "Ссылка заблокирована: недопустимая схема": "Nuoroda užblokuota: neleistina schema",
   "Ссылка-приглашение недействительна или устарела": "Kvietimo nuoroda nebegalioja arba pasenusi",
