@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "ms",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nAkaun disahkan bagi pihak sesi yang disimpan — kod tidak diperlukan.",
   "\nВ коде {1} цифр.": "\nKod mempunyai {1} angka.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "Tiada GIF yang disimpan — cari melalui carian",
   "Список пуст — не удалось получить сессии.": "Senarai kosong — gagal mendapatkan sesi.",
   "Список пуст.": "Senarai kosong.",
+  "Спойлер": "Spoiler",
   "Ссылка Telegram не распознана": "Pautan Telegram tidak dikenali",
   "Ссылка заблокирована: недопустимая схема": "Pautan disekat: skema tidak sah",
   "Ссылка-приглашение недействительна или устарела": "Pautan jemputan tidak sah atau telah tamat tempoh",
