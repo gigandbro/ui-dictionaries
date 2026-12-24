@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "ca",
- "count": 1064,
+ "count": 1063,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nEl compte es confirma en nom de la sessió desada — el codi no és necessari.",
   "\nВ коде {1} цифр.": "\nEl codi té {1} dígits.",
@@ -829,7 +829,6 @@
   "Сохранённых GIF нет — найдите через поиск": "No hi ha GIF desats — cerca'ls",
   "Список пуст — не удалось получить сессии.": "La llista està buida — no s'ha pogut obtenir la sessió.",
   "Список пуст.": "La llista està buida.",
-  "Спойлер": "Espòiler",
   "Ссылка Telegram не распознана": "Enllaç de Telegram no reconegut",
   "Ссылка заблокирована: недопустимая схема": "Enllaç bloquejat: esquema no vàlid",
   "Ссылка-приглашение недействительна или устарела": "Enllaç d'invitació invàlid o caducat",
