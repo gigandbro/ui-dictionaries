@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "uz",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nHisob saqlangan sessiya nomidan tasdiqlanadi — kod kerak emas.",
   "\nВ коде {1} цифр.": "\nKodda {1} raqamlar bor.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "Saqlangan GIFlar yo‘q — qidiruv orqali toping",
   "Список пуст — не удалось получить сессии.": "Ro'yxat bo'sh — sessiyani olishning iloji bo'lmadi.",
   "Список пуст.": "Ro'yxat bo'sh.",
+  "Спойлер": "Spoiler",
   "Ссылка Telegram не распознана": "Telegram havolasi tanib bo'lmadi",
   "Ссылка заблокирована: недопустимая схема": "Havola bloklangan: noto'g'ri sxema",
   "Ссылка-приглашение недействительна или устарела": "Taklif havolasi noto'g'ri yoki eskirgan",
