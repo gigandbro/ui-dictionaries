@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "az",
- "count": 1064,
+ "count": 1063,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nHesab saxlanılmış sessiya adından təsdiqlənir — kod tələb olunmur.",
   "\nВ коде {1} цифр.": "\nKodda {1} rəqəm var.",
@@ -829,7 +829,6 @@
   "Сохранённых GIF нет — найдите через поиск": "Yadda saxlanmış GIF yoxdur — axtarış vasitəsilə tapın",
   "Список пуст — не удалось получить сессии.": "Siyahı boşdur — sessiya əldə etmək mümkün olmadı.",
   "Список пуст.": "Siyahı boşdur.",
-  "Спойлер": "Spoiler",
   "Ссылка Telegram не распознана": "Telegram linki tanınmadı",
   "Ссылка заблокирована: недопустимая схема": "Link bloklanıb: icazəsiz sxem",
   "Ссылка-приглашение недействительна или устарела": "Dəvət linki etibarsız və ya köhnəlib",
