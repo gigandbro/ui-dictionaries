@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "no",
- "count": 1064,
+ "count": 1063,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nKontoen bekreftes på vegne av den lagrede økten — kode er ikke nødvendig.",
   "\nВ коде {1} цифр.": "\nKoden har {1} sifre.",
@@ -829,7 +829,6 @@
   "Сохранённых GIF нет — найдите через поиск": "Ingen lagrede GIF-er — søk etter dem",
   "Список пуст — не удалось получить сессии.": "Listen er tom — klarte ikke å hente økter.",
   "Список пуст.": "Listen er tom.",
-  "Спойлер": "Spoiler",
   "Ссылка Telegram не распознана": "Telegram-lenken ble ikke gjenkjent",
   "Ссылка заблокирована: недопустимая схема": "Lenken er blokkert: ugyldig skjema",
   "Ссылка-приглашение недействительна или устарела": "Invitasjonslenken er ugyldig eller utløpt",
