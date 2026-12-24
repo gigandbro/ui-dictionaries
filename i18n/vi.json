@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "vi",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nTài khoản được xác nhận từ phiên đã lưu — không cần mã.",
   "\nВ коде {1} цифр.": "\nMã gồm {1} chữ số.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "Không có GIF nào được lưu — hãy tìm qua tìm kiếm",
   "Список пуст — не удалось получить сессии.": "Danh sách trống — không thể lấy phiên.",
   "Список пуст.": "Danh sách trống.",
+  "Спойлер": "Spoiler",
   "Ссылка Telegram не распознана": "Liên kết Telegram không được nhận dạng",
   "Ссылка заблокирована: недопустимая схема": "Liên kết bị chặn: sơ đồ không hợp lệ",
   "Ссылка-приглашение недействительна или устарела": "Liên kết mời không hợp lệ hoặc đã hết hạn",
