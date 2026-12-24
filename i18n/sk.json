@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "sk",
- "count": 1064,
+ "count": 1063,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nÚčet sa potvrdzuje v mene uloženého sedenia — kód nie je potrebný.",
   "\nВ коде {1} цифр.": "\nV kóde {1} číslic.",
@@ -829,7 +829,6 @@
   "Сохранённых GIF нет — найдите через поиск": "Žiadne uložené GIF-y — nájdite ich cez vyhľadávanie",
   "Список пуст — не удалось получить сессии.": "Zoznam je prázdny — nepodarilo sa získať relácie.",
   "Список пуст.": "Zoznam je prázdny.",
-  "Спойлер": "SPOILER",
   "Ссылка Telegram не распознана": "Telegram odkaz nebol rozpoznaný",
   "Ссылка заблокирована: недопустимая схема": "Odkaz je zablokovaný: neplatná schéma",
   "Ссылка-приглашение недействительна или устарела": "Pozývací odkaz je neplatný alebo expirovaný",
