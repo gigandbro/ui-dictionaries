@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "lv",
- "count": 1064,
+ "count": 1063,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nKonts tiek apstiprināts saglabātās sesijas vārdā — kods nav nepieciešams.",
   "\nВ коде {1} цифр.": "\nKodā ir {1} cipari.",
@@ -829,7 +829,6 @@
   "Сохранённых GIF нет — найдите через поиск": "Nav saglabātu GIF — meklējiet, izmantojot meklēšanu",
   "Список пуст — не удалось получить сессии.": "Saraksts ir tukšs — neizdevās saņemt sesijas.",
   "Список пуст.": "Saraksts ir tukšs.",
-  "Спойлер": "Spoileris",
   "Ссылка Telegram не распознана": "Telegram saite nav atpazīta",
   "Ссылка заблокирована: недопустимая схема": "Saites bloķēta: nederīga shēma",
   "Ссылка-приглашение недействительна или устарела": "Ielūguma saite ir nederīga vai beigusies",
