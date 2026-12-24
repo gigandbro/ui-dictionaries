@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "hr",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nRačun se potvrđuje u ime spremljene sesije — kod nije potreban.",
   "\nВ коде {1} цифр.": "\nKod sadrži {1} znamenki.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "Nema spremljenih GIF-ova — pronađite ih putem pretraživanja",
   "Список пуст — не удалось получить сессии.": "Popis je prazan — nije bilo moguće dobiti sesije.",
   "Список пуст.": "Popis je prazan.",
+  "Спойлер": "SPOJLER",
   "Ссылка Telegram не распознана": "Telegram veza nije prepoznata",
   "Ссылка заблокирована: недопустимая схема": "Veza je blokirana: neprihvatljiva shema",
   "Ссылка-приглашение недействительна или устарела": "Pozivnica veza nije valjana ili je zastarjela",
