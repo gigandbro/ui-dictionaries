@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "sw",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nAkaunti inathibitishwa kwa niaba ya kikao kilicho hifadhiwa — nambari ya kuthibitisha haihitajiki.",
   "\nВ коде {1} цифр.": "\nKatika nambari ya kuthibitisha {1} tarakimu.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "Hakuna GIF zilizohifadhiwa — tafuta kupitia utafutaji",
   "Список пуст — не удалось получить сессии.": "Orodha ni tupu — haiwezi kupata vikao.",
   "Список пуст.": "Orodha ni tupu.",
+  "Спойлер": "Sipurile",
   "Ссылка Telegram не распознана": "Kiungo cha Telegram hakitambuliwi",
   "Ссылка заблокирована: недопустимая схема": "Kiungo kimezuiliwa: mpangilio usioruhusiwa",
   "Ссылка-приглашение недействительна или устарела": "Kiungo cha mwaliko si halali au kimeisha muda wake",
