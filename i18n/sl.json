@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "sl",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nRačun se potrdi v imenu shranjene seje — koda ni potrebna.",
   "\nВ коде {1} цифр.": "\nV kodi je {1} številk.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "Ni shranjenih GIF-ov — poiščite jih s pomočjo iskanja",
   "Список пуст — не удалось получить сессии.": "Seznam je prazen — ni bilo mogoče pridobiti seje.",
   "Список пуст.": "Seznam je prazen.",
+  "Спойлер": "Skrivnost",
   "Ссылка Telegram не распознана": "Telegram povezava ni prepoznana",
   "Ссылка заблокирована: недопустимая схема": "Povezava je blokirana: nedovoljena shema",
   "Ссылка-приглашение недействительна или устарела": "Povabilna povezava ni veljavna ali je potekla",
