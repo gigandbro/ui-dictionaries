@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "fi",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nTili vahvistetaan tallennetun istunnon nimissä — koodia ei tarvita.",
   "\nВ коде {1} цифр.": "\nKoodissa on {1} numeroa.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "Tallennettuja GIF-tiedostoja ei ole — etsi hakutoiminnolla",
   "Список пуст — не удалось получить сессии.": "Lista on tyhjä — ei onnistuttu hakemaan istuntoja.",
   "Список пуст.": "Lista on tyhjä.",
+  "Спойлер": "Spoileri",
   "Ссылка Telegram не распознана": "Telegram-linkkiä ei tunnistettu",
   "Ссылка заблокирована: недопустимая схема": "Linkki on estetty: virheellinen kaava",
   "Ссылка-приглашение недействительна или устарела": "Kutsulinkki on virheellinen tai vanhentunut",
