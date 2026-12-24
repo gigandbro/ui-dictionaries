@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "nl",
- "count": 1064,
+ "count": 1063,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nHet account wordt bevestigd namens de opgeslagen sessie — code is niet nodig.",
   "\nВ коде {1} цифр.": "\nDe code bevat {1} cijfers.",
@@ -829,7 +829,6 @@
   "Сохранённых GIF нет — найдите через поиск": "Geen opgeslagen GIF's — zoek via de zoekfunctie",
   "Список пуст — не удалось получить сессии.": "Lijst is leeg — sessies konden niet worden opgehaald.",
   "Список пуст.": "Lijst is leeg.",
-  "Спойлер": "Spoiler",
   "Ссылка Telegram не распознана": "Telegram-link niet herkend",
   "Ссылка заблокирована: недопустимая схема": "Link geblokkeerd: ongeldige schema",
   "Ссылка-приглашение недействительна или устарела": "Uitnodigingslink ongeldig of verlopen",
