@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "da",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nKontoen bekræftes på vegne af den gemte session — kode ikke nødvendig.",
   "\nВ коде {1} цифр.": "\nKoden har {1} cifre.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "Ingen gemte GIF'er — find dem via søgning",
   "Список пуст — не удалось получить сессии.": "Listen er tom — kunne ikke hente sessioner.",
   "Список пуст.": "Listen er tom.",
+  "Спойлер": "Spoiler",
   "Ссылка Telegram не распознана": "Telegram-link ikke genkendt",
   "Ссылка заблокирована: недопустимая схема": "Link blokeret: ugyldig skema",
   "Ссылка-приглашение недействительна или устарела": "Invitationslink ugyldigt eller udløbet",
