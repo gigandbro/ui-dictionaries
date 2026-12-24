@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "es",
- "count": 1063,
+ "count": 1064,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nLa cuenta se confirma en nombre de la sesión guardada; no se necesita ningún código.",
   "\nВ коде {1} цифр.": "\nEl código contiene {1} dígitos.",
@@ -829,6 +829,7 @@
   "Сохранённых GIF нет — найдите через поиск": "No hay GIF guardados: encuéntrelos mediante la búsqueda",
   "Список пуст — не удалось получить сессии.": "La lista está vacía: no se pudieron obtener las sesiones.",
   "Список пуст.": "La lista está vacía.",
+  "Спойлер": "Spoiler",
   "Ссылка Telegram не распознана": "Enlace de Telegram no reconocido",
   "Ссылка заблокирована: недопустимая схема": "Enlace bloqueado: esquema no válido",
   "Ссылка-приглашение недействительна или устарела": "El enlace de invitación no es válido o está desactualizado.",
