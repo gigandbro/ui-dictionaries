@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "en",
- "count": 1443,
+ "count": 1444,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nThe account is confirmed on behalf of the saved session — no code is needed.",
   "\nВ коде {1} цифр.": "\nThe code has {1} digits.",
@@ -228,6 +228,7 @@
   "Внешний вид": "Appearance",
   "Во весь экран": "Fullscreen",
   "Возврат за платные сообщения": "Refund for paid messages",
+  "Войдите снова, чтобы продолжить": "Sign in again to continue",
   "Войти": "Sign in",
   "Войти заново": "Sign in again",
   "Войти как бот": "Log in as a bot",
