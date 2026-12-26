@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "ms",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nAkaun disahkan bagi pihak sesi yang disimpan — kod tidak diperlukan.",
   "\nВ коде {1} цифр.": "\nKod mempunyai {1} angka.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Nota video",
   "Видеозвонок": "Panggilan video",
+  "Видеосообщение": "Mesej video",
   "Видеочат завершён": "Sembang video selesai",
   "Видеочат завершён · {1}": "Sembang video selesai · {1}",
   "Видеочат запланирован": "Sembang video dijadualkan",
@@ -275,6 +276,7 @@
   "Выключена": "Dimatikan",
   "Выключена — можно поставить пароль и подсказку": "Dimatikan — anda boleh menetapkan kata laluan dan petunjuk",
   "Выключить звук": "Matikan bunyi",
+  "Геолокация": "Geolokasi",
   "Геопозиция": "Geoposisi",
   "Геопозиция (в реальном времени)": "Geoposisi (secara masa nyata)",
   "Голосовое": "Suara",
