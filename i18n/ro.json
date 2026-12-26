@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "ro",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nContul este confirmat în numele sesiunii salvate — codul nu este necesar.",
   "\nВ коде {1} цифр.": "\nCodul are {1} cifre.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Notă video",
   "Видеозвонок": "Apel video",
+  "Видеосообщение": "Mesaj video",
   "Видеочат завершён": "Chat video încheiat",
   "Видеочат завершён · {1}": "Chat video încheiat · {1}",
   "Видеочат запланирован": "Chat video programat",
@@ -275,6 +276,7 @@
   "Выключена": "Dezactivat",
   "Выключена — можно поставить пароль и подсказку": "Dezactivat — poți seta o parolă și un indiciu",
   "Выключить звук": "Dezactivează sunetul",
+  "Геолокация": "Geolocație",
   "Геопозиция": "Geopozitie",
   "Геопозиция (в реальном времени)": "Poziție geografică (în timp real)",
   "Голосовое": "Vocal",
