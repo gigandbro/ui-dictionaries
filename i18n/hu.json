@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "hu",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nA fiókot a mentett munkamenet nevében igazolják — kód nem szükséges.",
   "\nВ коде {1} цифр.": "\nA kód {1} számjegyből áll.",
@@ -194,6 +194,7 @@
   "Видео": "Videó",
   "Видеозаметка": "Videójegyzet",
   "Видеозвонок": "Videohívás",
+  "Видеосообщение": "Videóüzenet",
   "Видеочат завершён": "Videócset befejeződött",
   "Видеочат завершён · {1}": "Videócset befejeződött · {1}",
   "Видеочат запланирован": "Videócset ütemezve",
@@ -275,6 +276,7 @@
   "Выключена": "Kikapcsolva",
   "Выключена — можно поставить пароль и подсказку": "Kikapcsolva — lehet jelszót és útmutatót beállítani",
   "Выключить звук": "Hang kikapcsolása",
+  "Геолокация": "Földrajzi hely",
   "Геопозиция": "Földrajzi hely",
   "Геопозиция (в реальном времени)": "Földrajzi helyzet (valós időben)",
   "Голосовое": "Hang",
