@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "tr",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nHesap, kayıtlı oturum adına doğrulanır — koda gerek yok.",
   "\nВ коде {1} цифр.": "\nKoddaki rakam sayısı {1}.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Video notu",
   "Видеозвонок": "Görüntülü arama",
+  "Видеосообщение": "Video mesajı",
   "Видеочат завершён": "Video sohbet sona erdi",
   "Видеочат завершён · {1}": "Video sohbet sona erdi · {1}",
   "Видеочат запланирован": "Video sohbet planlandı",
@@ -275,6 +276,7 @@
   "Выключена": "Kapalı",
   "Выключена — можно поставить пароль и подсказку": "Kapalı — parola ve ipucu eklenebilir",
   "Выключить звук": "Sesi kapat",
+  "Геолокация": "Coğrafi konum",
   "Геопозиция": "Konum",
   "Геопозиция (в реальном времени)": "Coğrafi konum (gerçek zamanlı)",
   "Голосовое": "Sesli",
