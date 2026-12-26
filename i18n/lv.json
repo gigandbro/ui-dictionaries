@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "lv",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nKonts tiek apstiprināts saglabātās sesijas vārdā — kods nav nepieciešams.",
   "\nВ коде {1} цифр.": "\nKodā ir {1} cipari.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Videozīmējums",
   "Видеозвонок": "Videozvans",
+  "Видеосообщение": "Videoziņa",
   "Видеочат завершён": "Videočats pabeigts",
   "Видеочат завершён · {1}": "Videočats pabeigts · {1}",
   "Видеочат запланирован": "Videočats plānots",
@@ -275,6 +276,7 @@
   "Выключена": "Izslēgta",
   "Выключена — можно поставить пароль и подсказку": "Izslēgta — var iestatīt paroli un uzvedni",
   "Выключить звук": "Izslēgt skaņu",
+  "Геолокация": "Ģeolokācija",
   "Геопозиция": "Ģeopozīcija",
   "Геопозиция (в реальном времени)": "Ģeopozīcija (reālā laikā)",
   "Голосовое": "Balss",
