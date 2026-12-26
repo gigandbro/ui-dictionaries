@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "de",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nDas Konto wird im Namen der gespeicherten Sitzung bestätigt – es ist kein Code erforderlich.",
   "\nВ коде {1} цифр.": "\nDer Code enthält {1} Ziffern.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Videonotiz",
   "Видеозвонок": "Videoanruf",
+  "Видеосообщение": "Videonachricht",
   "Видеочат завершён": "Videochat beendet",
   "Видеочат завершён · {1}": "Videochat beendet · {1}",
   "Видеочат запланирован": "Videochat geplant",
@@ -275,6 +276,7 @@
   "Выключена": "Aus",
   "Выключена — можно поставить пароль и подсказку": "Aus – Sie können ein Passwort und einen Hinweis festlegen",
   "Выключить звук": "Ton ausschalten",
+  "Геолокация": "Geolokalisierung",
   "Геопозиция": "Geolokalisierung",
   "Геопозиция (в реальном времени)": "Geoposition (in Echtzeit)",
   "Голосовое": "Stimme",
