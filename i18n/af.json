@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "af",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nDie rekening word bevestig namens die gestoorde sessie — kode is nie nodig nie.",
   "\nВ коде {1} цифр.": "\nDie kode het {1} syfers.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Video-nota",
   "Видеозвонок": "Video-oproep",
+  "Видеосообщение": "Videoboodskap",
   "Видеочат завершён": "Video-klets beëindig",
   "Видеочат завершён · {1}": "Video-klets beëindig · {1}",
   "Видеочат запланирован": "Video-klets beplan",
@@ -275,6 +276,7 @@
   "Выключена": "Afgeskakel",
   "Выключена — можно поставить пароль и подсказку": "Afgeskakel — jy kan 'n wagwoord en wenk instel",
   "Выключить звук": "Skakel klank af",
+  "Геолокация": "Geolokalisasie",
   "Геопозиция": "Geoposisie",
   "Геопозиция (в реальном времени)": "Geoposisie (regstreekse)",
   "Голосовое": "Stem",
