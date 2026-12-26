@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "az",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nHesab saxlanılmış sessiya adından təsdiqlənir — kod tələb olunmur.",
   "\nВ коде {1} цифр.": "\nKodda {1} rəqəm var.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Video qeyd",
   "Видеозвонок": "Videozəng",
+  "Видеосообщение": "Video mesaj",
   "Видеочат завершён": "Videoçat bitdi",
   "Видеочат завершён · {1}": "Videoçat bitdi · {1}",
   "Видеочат запланирован": "Videoçat planlaşdırıldı",
@@ -275,6 +276,7 @@
   "Выключена": "Söndürülüb",
   "Выключена — можно поставить пароль и подсказку": "Söndürülüb — şifrə və ipucu təyin etmək olar",
   "Выключить звук": "Səsi söndür",
+  "Геолокация": "Geolokasiya",
   "Геопозиция": "Coğrafi mövqe",
   "Геопозиция (в реальном времени)": "Coğrafi mövqe (real vaxtda)",
   "Голосовое": "Səsli",
