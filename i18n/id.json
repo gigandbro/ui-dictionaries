@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "id",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nAkun dikonfirmasi atas nama sesi yang disimpan — kode tidak diperlukan.",
   "\nВ коде {1} цифр.": "\nDalam kode ada {1} angka.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Catatan video",
   "Видеозвонок": "Panggilan video",
+  "Видеосообщение": "Pesan video",
   "Видеочат завершён": "Sesi video selesai",
   "Видеочат завершён · {1}": "Sesi video selesai · {1}",
   "Видеочат запланирован": "Sesi video dijadwalkan",
@@ -275,6 +276,7 @@
   "Выключена": "Dimatikan",
   "Выключена — можно поставить пароль и подсказку": "Dimatikan — bisa memasang kata sandi dan petunjuk",
   "Выключить звук": "Matikan suara",
+  "Геолокация": "Geolokasi",
   "Геопозиция": "Geolokasi",
   "Геопозиция (в реальном времени)": "Geoposisi (waktu nyata)",
   "Голосовое": "Suara",
