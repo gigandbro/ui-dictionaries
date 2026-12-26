@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "uz",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nHisob saqlangan sessiya nomidan tasdiqlanadi — kod kerak emas.",
   "\nВ коде {1} цифр.": "\nKodda {1} raqamlar bor.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Video eslatma",
   "Видеозвонок": "Videoqo'ng'iroq",
+  "Видеосообщение": "Videoxabar",
   "Видеочат завершён": "Videochat yakunlandi",
   "Видеочат завершён · {1}": "Videochat yakunlandi · {1}",
   "Видеочат запланирован": "Videochat rejalashtirilgan",
@@ -275,6 +276,7 @@
   "Выключена": "O‘chirilgan",
   "Выключена — можно поставить пароль и подсказку": "O‘chirilgan — parol va hint qo‘yish mumkin",
   "Выключить звук": "Ovozni o‘chirish",
+  "Геолокация": "Geolokatsiya",
   "Геопозиция": "Geopozitsiya",
   "Геопозиция (в реальном времени)": "Geopozitsiya (real vaqtda)",
   "Голосовое": "Ovozli",
