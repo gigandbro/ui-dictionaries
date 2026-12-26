@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "sl",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nRačun se potrdi v imenu shranjene seje — koda ni potrebna.",
   "\nВ коде {1} цифр.": "\nV kodi je {1} številk.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Video opomba",
   "Видеозвонок": "Video klic",
+  "Видеосообщение": "Videosporočilo",
   "Видеочат завершён": "Videoklepet je zaključen",
   "Видеочат завершён · {1}": "Videoklepet je zaključen · {1}",
   "Видеочат запланирован": "Videoklepet je načrtovan",
@@ -275,6 +276,7 @@
   "Выключена": "Izklopljeno",
   "Выключена — можно поставить пароль и подсказку": "Izklopljeno — lahko nastavite geslo in namig",
   "Выключить звук": "Izklopite zvok",
+  "Геолокация": "Geolokacija",
   "Геопозиция": "Geolokacija",
   "Геопозиция (в реальном времени)": "Geopozicija (v realnem času)",
   "Голосовое": "Glasovno",
