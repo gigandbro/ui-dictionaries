@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "lt",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nPaskyra patvirtinama išsaugotos sesijos vardu — kodas nereikalingas.",
   "\nВ коде {1} цифр.": "\nKode {1} skaitmenų.",
@@ -194,6 +194,7 @@
   "Видео": "Vaizdo įrašas",
   "Видеозаметка": "Vaizdo užrašas",
   "Видеозвонок": "Vaizdo skambutis",
+  "Видеосообщение": "Vaizdo žinutė",
   "Видеочат завершён": "Vaizdo pokalbis baigtas",
   "Видеочат завершён · {1}": "Vaizdo pokalbis baigtas · {1}",
   "Видеочат запланирован": "Vaizdo pokalbis suplanuotas",
@@ -275,6 +276,7 @@
   "Выключена": "Išjungta",
   "Выключена — можно поставить пароль и подсказку": "Išjungta — galima nustatyti slaptažodį ir užuominą",
   "Выключить звук": "Išjungti garsą",
+  "Геолокация": "Geolokacija",
   "Геопозиция": "Geopozicija",
   "Геопозиция (в реальном времени)": "Geopozicija (realiu laiku)",
   "Голосовое": "Balso",
