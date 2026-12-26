@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "sv",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nKontot bekräftas å namn av den sparade sessionen — ingen kod behövs.",
   "\nВ коде {1} цифр.": "\nKoden har {1} siffror.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Videonotering",
   "Видеозвонок": "Videosamtal",
+  "Видеосообщение": "Videomeddelande",
   "Видеочат завершён": "Videochatt avslutad",
   "Видеочат завершён · {1}": "Videochatt avslutad · {1}",
   "Видеочат запланирован": "Videochatt planerad",
@@ -275,6 +276,7 @@
   "Выключена": "Avstängd",
   "Выключена — можно поставить пароль и подсказку": "Avstängd — du kan ställa in ett lösenord och en ledtråd",
   "Выключить звук": "Stäng av ljud",
+  "Геолокация": "Geolokalisering",
   "Геопозиция": "Geoposition",
   "Геопозиция (в реальном времени)": "Geoposition (i realtid)",
   "Голосовое": "Röst",
