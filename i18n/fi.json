@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "fi",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nTili vahvistetaan tallennetun istunnon nimissä — koodia ei tarvita.",
   "\nВ коде {1} цифр.": "\nKoodissa on {1} numeroa.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Videomuistio",
   "Видеозвонок": "Videopuhelu",
+  "Видеосообщение": "Videoviesti",
   "Видеочат завершён": "Videokeskustelu päättyi",
   "Видеочат завершён · {1}": "Videokeskustelu päättyi · {1}",
   "Видеочат запланирован": "Videokeskustelu on suunniteltu",
@@ -275,6 +276,7 @@
   "Выключена": "Pois päältä",
   "Выключена — можно поставить пароль и подсказку": "Pois päältä — voit asettaa salasanan ja vihjeen",
   "Выключить звук": "Poista ääni käytöstä",
+  "Геолокация": "Geopaikka",
   "Геопозиция": "Sijainti",
   "Геопозиция (в реальном времени)": "Geopaikka (reaaliajassa)",
   "Голосовое": "Ääniviesti",
