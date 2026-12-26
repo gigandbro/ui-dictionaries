@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "cs",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nÚčet je potvrzován jménem uložené relace — kód není potřeba.",
   "\nВ коде {1} цифр.": "\nV kódu je {1} číslic.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Videozáznam",
   "Видеозвонок": "Videohovor",
+  "Видеосообщение": "Videohovor",
   "Видеочат завершён": "Videochat ukončen",
   "Видеочат завершён · {1}": "Videochat ukončen · {1}",
   "Видеочат запланирован": "Videochat naplánován",
@@ -275,6 +276,7 @@
   "Выключена": "Vypnuto",
   "Выключена — можно поставить пароль и подсказку": "Vypnuto — můžete nastavit heslo a nápovědu",
   "Выключить звук": "Ztlumit",
+  "Геолокация": "Geolokace",
   "Геопозиция": "Geopozice",
   "Геопозиция (в реальном времени)": "Geopozice (v reálném čase)",
   "Голосовое": "Hlasové",
