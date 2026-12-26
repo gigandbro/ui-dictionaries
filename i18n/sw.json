@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "sw",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nAkaunti inathibitishwa kwa niaba ya kikao kilicho hifadhiwa — nambari ya kuthibitisha haihitajiki.",
   "\nВ коде {1} цифр.": "\nKatika nambari ya kuthibitisha {1} tarakimu.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Kumbuka Video",
   "Видеозвонок": "Mkutano wa video",
+  "Видеосообщение": "Ujumbe wa video",
   "Видеочат завершён": "Sambazi la video limekamilika",
   "Видеочат завершён · {1}": "Sambazi la video limekamilika · {1}",
   "Видеочат запланирован": "Sambazi la video limepangwa",
@@ -275,6 +276,7 @@
   "Выключена": "Imezimwa",
   "Выключена — можно поставить пароль и подсказку": "Imezimwa — unaweza kuweka nenosiri na vidokezo",
   "Выключить звук": "Zima sauti",
+  "Геолокация": "Mahali",
   "Геопозиция": "Uwepo wa kijiografia",
   "Геопозиция (в реальном времени)": "Jumla ya kijiografia (ya muda halisi)",
   "Голосовое": "Sauti",
