@@ -1,7 +1,7 @@
 {
  "format": 1,
  "language": "sk",
- "count": 1356,
+ "count": 1358,
  "entries": {
   "\nАккаунт подтверждается от имени сохранённой сессии — код не нужен.": "\nÚčet sa potvrdzuje v mene uloženého sedenia — kód nie je potrebný.",
   "\nВ коде {1} цифр.": "\nV kóde {1} číslic.",
@@ -194,6 +194,7 @@
   "Видео": "Video",
   "Видеозаметка": "Video poznámka",
   "Видеозвонок": "Videohovor",
+  "Видеосообщение": "Videospráva",
   "Видеочат завершён": "Videohovor ukončený",
   "Видеочат завершён · {1}": "Videohovor ukončený · {1}",
   "Видеочат запланирован": "Videohovor naplánovaný",
@@ -275,6 +276,7 @@
   "Выключена": "Vypnuté",
   "Выключена — можно поставить пароль и подсказку": "Vypnuté — môžete nastaviť heslo a nápovedu",
   "Выключить звук": "Vypnúť zvuk",
+  "Геолокация": "Geolokácia",
   "Геопозиция": "Geopozícia",
   "Геопозиция (в реальном времени)": "Geopozícia (v reálnom čase)",
   "Голосовое": "Hlasovo",
